@@ -1,11 +1,11 @@
 // All site content lives here. Edit text here, not in App.jsx.
 export const guideLines = {
   home: "Hey, Can you push your screen little up...",
-  about: 'Sorry, for the long introduction but it is worth reading.',
+  about: 'Long intro, but worth reading...',
   projects: "Here's what I've built...",
   experience: "I've shipped features in real internships.",
   learning: 'Always learning. Right now: Spring and Spring Boot.',
-  journey: 'My story is longer than this. Surely will it update soon.',
+  journey: 'My story is longer than this... Stay tune for more...',
   contact: "Looking for a Java Full Stack role. Let's talk.",
   click: 'Hey, that tickles! Keep scrolling.',
   resume: 'Want the short version? Grab my resume.',
@@ -20,7 +20,7 @@ export const facts = [
   ['Tools', 'Git, GitHub, Postman'],
 ]
 export const projects = [
-  { name: 'AI-Driven Personalized Career Roadmap System', when: 'Final year', status: 'In progress',
+  { name: 'AI-Driven Personalized Career Roadmap System', when: 'Final Year Project', status: 'In progress',
     text: 'Recommends career paths from a person\'s skills and interests, built for the Indian job market. It uses IKIGAI, a Japanese framework, to understand personality and match careers to it.',
     tags: ['Java', 'Spring Boot', 'PostgreSQL', 'ReactJS'], links: [] },
   { name: 'Expense Manager', when: 'Jul to Sep 2026', status: 'Live',

@@ -3,7 +3,7 @@ import { guideLines, nav, facts, projects, jobs, learning, journey, links } from
 
 const base = import.meta.env.BASE_URL
 // One avatar image per section. Missing files fall back to avatar.png, so you can add poses one at a time.
-const poses = { home: 'avatar.png', about: 'public/hand on chest.png', projects: 'avatar-projects.png', experience: 'avatar-experience.png', learning: 'avatar-experience.png', journey: 'avatar-experience.png', contact: 'avatar-contact.png' }
+const poses = { home: 'avatar.png', about: 'avatar-about.png', projects: 'avatar-projects.png', experience: 'avatar-experience.png', learning: 'avatar-experience.png', journey: 'avatar-experience.png', contact: 'avatar-contact.png' }
 const ids = ['home', 'about', 'projects', 'experience', 'learning', 'journey', 'contact']
 
 function useActive() {
@@ -60,7 +60,7 @@ export default function App() {
           <h2>About</h2>
           <div className="about">
             <figure className="idcard">
-              <img src={base + 'public/blackbg.png'} alt="Portrait of Harshal Jawale" />
+              <img src={base + 'blackbg.png'} alt="Portrait of Harshal Jawale" />
               <figcaption><strong>Harshal Jawale</strong><span>Computer Engineering, Nashik</span></figcaption>
             </figure>
             <div>

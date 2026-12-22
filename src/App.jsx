@@ -61,7 +61,7 @@ export default function App() {
           <div className="about">
             <figure className="idcard">
               <img src={base + 'portraitbg.png'} alt="Portrait of Harshal Jawale" />
-              <figcaption><strong>Harshal Jawale</strong><span>Computer Engineering, Nashik</span></figcaption>
+              <figcaption><strong>Harshal Jawale</strong><span>Computer Engineer, Nashik</span></figcaption>
             </figure>
             <div>
               <p className="big">I'm a final-year Computer Engineering student working toward becoming a Java full stack developer. I like building apps that solve a real need, like the expense tracker I made because I wanted one for myself.</p>

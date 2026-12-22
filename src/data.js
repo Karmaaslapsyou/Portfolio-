@@ -1,11 +1,11 @@
 // All site content lives here. Edit text here, not in App.jsx.
 export const guideLines = {
   home: "Hey, Can you push your screen little up...",
-  about: 'Engineering student who loves to solve problem.',
-  projects: "Here's what I've built. Take a look.",
+  about: 'Sorry, for the long introduction but it is worth reading.',
+  projects: "Here's what I've built...",
   experience: "I've shipped features in real internships.",
   learning: 'Always learning. Right now: Spring and Spring Boot.',
-  journey: 'My story is longer than this. Will update soon.',
+  journey: 'My story is longer than this. Surely will it update soon.',
   contact: "Looking for a Java Full Stack role. Let's talk.",
   click: 'Hey, that tickles! Keep scrolling.',
   resume: 'Want the short version? Grab my resume.',

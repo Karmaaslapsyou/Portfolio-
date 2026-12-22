@@ -60,7 +60,7 @@ export default function App() {
           <h2>About</h2>
           <div className="about">
             <figure className="idcard">
-              <img src={base + 'public/BlackBg.png'} alt="Portrait of Harshal Jawale" />
+              <img src={base + 'public/blackbg.png'} alt="Portrait of Harshal Jawale" />
               <figcaption><strong>Harshal Jawale</strong><span>Computer Engineering, Nashik</span></figcaption>
             </figure>
             <div>

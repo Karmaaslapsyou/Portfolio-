@@ -49,7 +49,7 @@ export default function App() {
       <main>
         <section id="home" className="hero-sec">
           <h1>Harshal<br />Here!!</h1>
-          <p className="lede"> A Java Full Stack Developer, who builds real projects and love to document HimSELF :)</p>
+          <p className="lede"> A Java Full Stack Developer, who builds... and loves to document HimSELF :)</p>
           <div className="row">
             <a className="btn" href="#projects">See what I've built</a>
             <a className="btn ghost" href="#contact">Say hello</a>

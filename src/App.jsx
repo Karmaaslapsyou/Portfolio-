@@ -60,7 +60,7 @@ export default function App() {
           <h2>About</h2>
           <div className="about">
             <figure className="idcard">
-              <img src={base + 'blackbg.png'} alt="Portrait of Harshal Jawale" />
+              <img src={'blackbg.png'} alt="Portrait of Harshal Jawale" />
               <figcaption><strong>Harshal Jawale</strong><span>Computer Engineering, Nashik</span></figcaption>
             </figure>
             <div>
@@ -120,12 +120,12 @@ export default function App() {
           <div className="row">
             <a className="btn ghost" href={links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
             <a className="btn ghost" href={links.github} target="_blank" rel="noreferrer">GitHub</a>
-            <a className="btn ghost" href={links.contact} target="_blank" rel="noreferrer">Direct Contact ?</a>
+            <a className="btn ghost" href={'resume.pdf'} target="_blank" rel="noreferrer">Direct Contact ?</a>
           </div>
         </section>
       </main>
 
-      <footer>© Created with 🧡 BY Developer: Harshal</footer>
+      <footer>© 2026 Built with 🧡 by Harshal</footer>
       <Guide active={active} text={text} onTap={() => say(guideLines.click, 3000)} />
     </>
   )

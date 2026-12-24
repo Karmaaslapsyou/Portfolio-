@@ -38,7 +38,7 @@ export default function App() {
   return (
     <>
       <header className="nav">
-        <a href="#home" className="logo" ><strong > 🙏 नमस्कार मंडळी ...</strong></a>
+        <a href="#home" className="logo" ><strong > HELLOOO...</strong></a>
         <nav aria-label="Sections">
           {nav.map(([id, label]) => <a key={id} href={'#' + id} className={active === id ? 'on' : ''}>{label}</a>)}
         </nav>
